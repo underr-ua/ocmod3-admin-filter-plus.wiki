@@ -1,0 +1,1 @@
+* Filtering products by clicking on category names in the сategory list
